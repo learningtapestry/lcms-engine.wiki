@@ -7,6 +7,10 @@
 * [Redis](https://redis.io/topics/quickstart) `>= v3.0`
 * [ruby](https://www.ruby-lang.org/en/documentation/installation/) `v2.5.2`
 
+## Additional documentation
+
+Check the `docs` folder for additional documentation.
+
 ## Pull Requests
 
 Considering submitting a pull request to LCMS? Please review the [pull request process](Pull-request-process) information.
