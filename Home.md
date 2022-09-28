@@ -18,8 +18,6 @@ Check the `docs` folder for additional documentation.
 
 ## Pull Requests
 
-## Creating a Pull Request
-
 Thank you for deciding to contribute! Before you create a pull request, please [create an issue](https://github.com/learningtapestry/lcms-engine/issues) so that the maintainers have a chance to review and discuss your suggestion.
 
 When you create a pull request, please note whether it is a bug or an enhancement and reference the issue id (use `fixes #` syntax) so that we can track your PR to the issue. Please do add tests for your proposed change, and ensure tests pass locally before submitting your PR.
