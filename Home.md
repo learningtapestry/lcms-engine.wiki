@@ -11,6 +11,11 @@
 
 Check the `docs` folder for additional documentation.
 
+- [Environment variables](https://github.com/learningtapestry/lcms-engine/blob/master/docs/env-variables.md)
+- [Google Cloud platform setup](https://github.com/learningtapestry/lcms-engine/blob/master/docs/google-cloud-platform-setup.md)
+- [PDF generation](https://github.com/learningtapestry/lcms-engine/blob/master/docs/pdf-generation.md)
+- [How to build and publish gem](https://github.com/learningtapestry/lcms-engine/blob/master/docs/how-to-build-and-publish.md)
+
 ## Pull Requests
 
 Considering submitting a pull request to LCMS? Please review the [pull request process](Pull-request-process) information.
