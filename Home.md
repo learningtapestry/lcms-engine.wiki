@@ -5,7 +5,7 @@
 * [yarn](http://yarnpkg.com) `>=1.17.1`
 * [PostgreSQL](https://www.postgresql.org/download/) `>=v9.6`
 * [Redis](https://redis.io/topics/quickstart) `>= v3.0`
-* [ruby](https://www.ruby-lang.org/en/documentation/installation/) `v2.5.2`
+* [ruby](https://www.ruby-lang.org/en/documentation/installation/) `v2.7`
 
 ## Additional documentation
 
