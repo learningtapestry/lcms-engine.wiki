@@ -4,3 +4,4 @@
   - [Google Cloud platform](https://github.com/learningtapestry/lcms-engine/blob/master/docs/google-cloud-platform-setup.md)
   - [ImageMagick](ImageMagick)
 - [Running the project](Running-the-project)
+- [How to build and publish gem](https://github.com/learningtapestry/lcms-engine/blob/master/docs/how-to-build-and-publish.md)
