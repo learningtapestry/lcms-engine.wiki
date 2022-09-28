@@ -1,6 +1,6 @@
 - [Home](Home)
 - Setup
-  - [Environment variables](Environment-variables)
+  - [Environment variables](https://github.com/learningtapestry/lcms-engine/blob/master/docs/env-variables.md)
   - [Google Cloud platform](https://github.com/learningtapestry/lcms-engine/blob/master/docs/google-cloud-platform-setup.md)
   - [ImageMagick](ImageMagick)
 - [Running the project](Running-the-project)
