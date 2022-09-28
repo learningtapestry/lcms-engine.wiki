@@ -1,6 +1,6 @@
 - [Home](Home)
 - Setup
   - [Environment variables](Environment-variables)
-  - [Google Cloud platform](docs/google-cloud-platform-setup)
+  - [Google Cloud platform](docs/google-cloud-platform-setup "Google Cloud platform")
   - [ImageMagick](ImageMagick)
 - [Running the project](Running-the-project)
